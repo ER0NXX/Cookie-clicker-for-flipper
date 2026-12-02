@@ -1,0 +1,8 @@
+App(
+    appid="cookie_clicker",
+    name="Cookie Clicker",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="cookie_clicker_app",
+    requires=["gui", "storage"],
+    fap_category="Games",
+)
